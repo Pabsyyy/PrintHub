@@ -1,0 +1,164 @@
+Microsoft Windows [Version 10.0.19045.6456]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Hezron>cd desktop
+
+C:\Users\Hezron\Desktop>md "System Files" && md "Program Files"
+
+C:\Users\Hezron\Desktop>cd "System Files
+
+C:\Users\Hezron\Desktop\System Files>echo > sys.txt
+
+C:\Users\Hezron\Desktop\System Files>cd..
+
+C:\Users\Hezron\Desktop>cd "Program Files"
+
+C:\Users\Hezron\Desktop\Program Files>echo > prog.txt
+
+C:\Users\Hezron\Desktop\Program Files>cd..
+
+C:\Users\Hezron\Desktop>icacls "Program Files" && icacls "System Files"
+Program Files BUILTIN\Users:(I)(OI)(CI)(M)
+              NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+              BUILTIN\Administrators:(I)(OI)(CI)(F)
+              DESKTOP-ALE417D\Hezron:(I)(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+System Files BUILTIN\Users:(I)(OI)(CI)(M)
+             NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+             BUILTIN\Administrators:(I)(OI)(CI)(F)
+             DESKTOP-ALE417D\Hezron:(I)(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop>cd "Program Files"
+
+C:\Users\Hezron\Desktop\Program Files>icalcs prog.txt /grant "Hezron":(F,M,WDAC)
+'icalcs' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Hezron\Desktop\Program Files>icalcs prog.txt /grant Hezron:(F,M,WDAC)
+'icalcs' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Hezron\Desktop\Program Files>icacls prog.txt /grant Hezron:(F,M,WDAC)
+processed file: prog.txt
+Successfully processed 1 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop\Program Files>cd..
+
+C:\Users\Hezron\Desktop>cd "System Files"
+
+C:\Users\Hezron\Desktop\System Files>icacls sys.txt /grant Hezron:(F,M,WDAC)
+processed file: sys.txt
+Successfully processed 1 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop\System Files>icacls sys.txt /deny Hezron:(D,WDAC)
+processed file: sys.txt
+Successfully processed 1 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop\System Files>cd..
+
+C:\Users\Hezron\Desktop>cd "Program Files"
+
+C:\Users\Hezron\Desktop\Program Files>icacls prog.txt /grant Hezron:(D,WDAC)
+processed file: prog.txt
+Successfully processed 1 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop\Program Files>cd..
+
+C:\Users\Hezron\Desktop>icacls "System Files"
+System Files BUILTIN\Users:(I)(OI)(CI)(M)
+             NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+             BUILTIN\Administrators:(I)(OI)(CI)(F)
+             DESKTOP-ALE417D\Hezron:(I)(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop>icacls "Program Files"
+Program Files BUILTIN\Users:(I)(OI)(CI)(M)
+              NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+              BUILTIN\Administrators:(I)(OI)(CI)(F)
+              DESKTOP-ALE417D\Hezron:(I)(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop>icacls *.txt
+Gagarin,Hezron.txt BUILTIN\Users:(I)(M)
+                   NT AUTHORITY\SYSTEM:(I)(F)
+                   BUILTIN\Administrators:(I)(F)
+                   DESKTOP-ALE417D\Hezron:(I)(F)
+
+New Text Document (2).txt BUILTIN\Users:(I)(M)
+                          NT AUTHORITY\SYSTEM:(I)(F)
+                          BUILTIN\Administrators:(I)(F)
+                          DESKTOP-ALE417D\Hezron:(I)(F)
+
+VALENTINO_DG_OS-LQ1.txt NT AUTHORITY\SYSTEM:(F)
+                        BUILTIN\Administrators:(F)
+                        DESKTOP-ALE417D\Hezron:(F)
+                        BUILTIN\Users:(I)(M)
+                        NT AUTHORITY\SYSTEM:(I)(F)
+                        BUILTIN\Administrators:(I)(F)
+                        DESKTOP-ALE417D\Hezron:(I)(F)
+
+Successfully processed 3 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop>rd /s "Program Files" && del "System Files"/sys.txt
+Program Files, Are you sure (Y/N)? Y
+Parameter format not correct - "sys.txt".
+
+C:\Users\Hezron\Desktop>rd /s "Program Files" && del "System Files"\sys.txt
+Program Files, Are you sure (Y/N)? Y
+The system cannot find the file specified.
+
+C:\Users\Hezron\Desktop>icacls *.txt /grant Hezron:(D)
+processed file: Gagarin,Hezron.txt
+processed file: New Text Document (2).txt
+processed file: VALENTINO_DG_OS-LQ1.txt
+Successfully processed 3 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop>icacls *.txt
+Gagarin,Hezron.txt DESKTOP-ALE417D\Hezron:(D)
+                   BUILTIN\Users:(I)(M)
+                   NT AUTHORITY\SYSTEM:(I)(F)
+                   BUILTIN\Administrators:(I)(F)
+                   DESKTOP-ALE417D\Hezron:(I)(F)
+
+New Text Document (2).txt DESKTOP-ALE417D\Hezron:(D)
+                          BUILTIN\Users:(I)(M)
+                          NT AUTHORITY\SYSTEM:(I)(F)
+                          BUILTIN\Administrators:(I)(F)
+                          DESKTOP-ALE417D\Hezron:(I)(F)
+
+VALENTINO_DG_OS-LQ1.txt NT AUTHORITY\SYSTEM:(F)
+                        BUILTIN\Administrators:(F)
+                        DESKTOP-ALE417D\Hezron:(F)
+                        BUILTIN\Users:(I)(M)
+                        NT AUTHORITY\SYSTEM:(I)(F)
+                        BUILTIN\Administrators:(I)(F)
+                        DESKTOP-ALE417D\Hezron:(I)(F)
+
+Successfully processed 3 files; Failed processing 0 files
+
+C:\Users\Hezron\Desktop>chkdsk C: /f
+Access Denied as you do not have sufficient privileges or
+the disk may be locked by another process.
+You have to invoke this utility running in elevated mode
+and make sure the disk is unlocked.
+
+C:\Users\Hezron\Desktop>list C
+'list' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Hezron\Desktop>wmic logicaldisk get Caption
+Caption
+C:
+D:
+
+
+C:\Users\Hezron\Desktop>chkdsk C: /f
+Access Denied as you do not have sufficient privileges or
+the disk may be locked by another process.
+You have to invoke this utility running in elevated mode
+and make sure the disk is unlocked.

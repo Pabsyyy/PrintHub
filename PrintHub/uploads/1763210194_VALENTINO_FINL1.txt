@@ -1,0 +1,1199 @@
+Microsoft Windows [Version 10.0.26100.1742]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\ComLab - A>start notepad
+
+C:\Users\ComLab - A>start msedge
+
+C:\Users\ComLab - A>start mspaint
+
+C:\Users\ComLab - A>tasklist /v "PID gt 100" /fo csv
+ERROR: Invalid argument/option - 'PID gt 100'.
+Type "TASKLIST /?" for usage.
+
+C:\Users\ComLab - A>tasklist /v /fi "PID gt 100" /fo csv
+"Image Name","PID","Session Name","Session#","Mem Usage","Status","User Name","CPU Time","Window Title"
+"Registry","124","Services","0","56,596 K","Unknown","N/A","0:00:00","N/A"
+"smss.exe","568","Services","0","1,304 K","Unknown","N/A","0:00:00","N/A"
+"csrss.exe","812","Services","0","6,812 K","Unknown","N/A","0:00:00","N/A"
+"wininit.exe","884","Services","0","8,036 K","Unknown","N/A","0:00:00","N/A"
+"csrss.exe","892","Console","1","6,968 K","Unknown","N/A","0:00:05","N/A"
+"winlogon.exe","956","Console","1","12,708 K","Unknown","N/A","0:00:00","N/A"
+"services.exe","476","Services","0","9,940 K","Unknown","N/A","0:00:02","N/A"
+"svchost.exe","1040","Services","0","31,980 K","Unknown","N/A","0:00:03","N/A"
+"fontdrvhost.exe","1076","Services","0","3,616 K","Unknown","N/A","0:00:00","N/A"
+"fontdrvhost.exe","1080","Console","1","4,356 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1172","Services","0","15,496 K","Unknown","N/A","0:00:05","N/A"
+"svchost.exe","1216","Services","0","10,636 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1300","Services","0","9,760 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1384","Services","0","12,036 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1448","Services","0","10,632 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1472","Services","0","6,868 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1680","Services","0","12,516 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1736","Services","0","14,660 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1808","Services","0","13,132 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1824","Services","0","7,212 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1832","Services","0","14,172 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1840","Services","0","14,212 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1848","Services","0","9,580 K","Unknown","N/A","0:00:00","N/A"
+"dwm.exe","1872","Console","1","154,640 K","Running","N/A","0:01:28","DWM Notification Window"
+"svchost.exe","756","Services","0","18,084 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","772","Services","0","16,576 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","2104","Services","0","66,132 K","Unknown","N/A","0:00:18","N/A"
+"svchost.exe","2112","Services","0","9,296 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2132","Services","0","7,092 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2168","Services","0","7,352 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2352","Services","0","9,872 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2416","Services","0","10,248 K","Unknown","N/A","0:00:03","N/A"
+"svchost.exe","2436","Services","0","8,296 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2456","Services","0","8,976 K","Unknown","N/A","0:00:00","N/A"
+"Memory Compression","2468","Services","0","166,012 K","Unknown","N/A","0:00:04","N/A"
+"svchost.exe","2500","Services","0","13,440 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2568","Services","0","9,564 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2588","Services","0","12,464 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","2784","Services","0","15,268 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2828","Services","0","9,532 K","Unknown","N/A","0:00:00","N/A"
+"RtkAudioService64.exe","2892","Services","0","9,548 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2908","Services","0","8,476 K","Unknown","N/A","0:00:00","N/A"
+"dllhost.exe","1636","Services","0","10,068 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3008","Services","0","12,152 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3108","Services","0","8,836 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3232","Services","0","18,892 K","Unknown","N/A","0:00:03","N/A"
+"svchost.exe","3256","Services","0","11,204 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3400","Services","0","21,364 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3448","Services","0","15,380 K","Unknown","N/A","0:00:00","N/A"
+"spoolsv.exe","3524","Services","0","16,748 K","Unknown","N/A","0:00:00","N/A"
+"RAVBg64.exe","3532","Console","1","15,404 K","Running","N/A","0:00:00","Realtek HD Audio Background Process for Vista"
+"svchost.exe","3604","Services","0","20,480 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","3676","Services","0","9,088 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3756","Services","0","19,576 K","Unknown","N/A","0:00:04","N/A"
+"svchost.exe","3872","Services","0","16,288 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3992","Services","0","36,320 K","Unknown","N/A","0:00:01","N/A"
+"AdminService.exe","4000","Services","0","9,720 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","4012","Services","0","21,712 K","Unknown","N/A","0:00:02","N/A"
+"OfficeClickToRun.exe","4048","Services","0","42,068 K","Unknown","N/A","0:00:01","N/A"
+"jhi_service.exe","4060","Services","0","7,552 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","4080","Services","0","12,868 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3912","Services","0","11,160 K","Unknown","N/A","0:00:00","N/A"
+"MpDefenderCoreService.exe","3724","Services","0","17,864 K","Unknown","N/A","0:00:00","N/A"
+"LMS.exe","4108","Services","0","9,968 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","4120","Services","0","19,080 K","Unknown","N/A","0:00:02","N/A"
+"svchost.exe","4132","Services","0","10,996 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","4148","Services","0","6,600 K","Unknown","N/A","0:00:00","N/A"
+"vmnetdhcp.exe","4176","Services","0","6,140 K","Unknown","N/A","0:00:00","N/A"
+"vmnat.exe","4196","Services","0","7,300 K","Unknown","N/A","0:00:00","N/A"
+"WavesSysSvc64.exe","4212","Services","0","11,536 K","Unknown","N/A","0:00:00","N/A"
+"WMIRegistrationService.exe","4228","Services","0","12,772 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","4264","Services","0","18,836 K","Unknown","N/A","0:00:00","N/A"
+"MsMpEng.exe","4352","Services","0","169,244 K","Unknown","N/A","0:00:35","N/A"
+"vmware-authd.exe","4708","Services","0","11,984 K","Unknown","N/A","0:00:00","N/A"
+"vmware-usbarbitrator64.exe","4716","Services","0","13,216 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","5336","Services","0","10,008 K","Unknown","N/A","0:00:00","N/A"
+"AggregatorHost.exe","5732","Services","0","10,120 K","Unknown","N/A","0:00:00","N/A"
+"sihost.exe","5792","Console","1","34,052 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:02","N/A"
+"svchost.exe","5840","Console","1","21,552 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","5896","Console","1","6,724 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","5956","Console","1","30,136 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Windows Push Notifications Platform"
+"taskhostw.exe","6004","Console","1","17,528 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Task Host Window"
+"MicrosoftEdgeUpdate.exe","6012","Services","0","3,632 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","6056","Services","0","23,240 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","3488","Services","0","20,420 K","Unknown","N/A","0:00:00","N/A"
+"ShellHost.exe","4284","Console","1","35,600 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Quick Settings"
+"explorer.exe","5084","Console","1","202,668 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:23","New tab"
+"WmiPrvSE.exe","5584","Services","0","11,080 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","6272","Services","0","5,208 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","6316","Console","1","22,980 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","6384","Services","0","13,200 K","Unknown","N/A","0:00:00","N/A"
+"SearchHost.exe","6868","Console","1","271,104 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:29","Search"
+"StartMenuExperienceHost.exe","6892","Console","1","89,012 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:02","Start"
+"Widgets.exe","6900","Console","1","40,812 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","N/A"
+"RuntimeBroker.exe","6992","Console","1","58,356 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:03","N/A"
+"svchost.exe","7060","Console","1","21,828 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"RuntimeBroker.exe","1268","Console","1","27,800 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OLEChannelWnd"
+"dllhost.exe","6200","Console","1","16,704 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"ctfmon.exe","8104","Console","1","32,888 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:11","N/A"
+"NisSrv.exe","6716","Services","0","11,412 K","Unknown","N/A","0:00:00","N/A"
+"SecurityHealthSystray.exe","7740","Console","1","12,068 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"SecurityHealthService.exe","3084","Services","0","21,512 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3780","Services","0","13,328 K","Unknown","N/A","0:00:00","N/A"
+"MoUsoCoreWorker.exe","7236","Services","0","20,952 K","Unknown","N/A","0:00:03","N/A"
+"MoNotificationUx.exe","6516","Console","1","12,136 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","WUIconWindow"
+"RtkNGUI64.exe","5908","Console","1","16,680 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Realtek HD Audio New CPL background window"
+"RAVBg64.exe","6948","Console","1","16,684 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Realtek HD Audio Background Process for Vista"
+"unsecapp.exe","4008","Console","1","8,916 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"WavesSvc64.exe","7748","Console","1","14,772 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","WavesFXConnection_Capture"
+"SearchIndexer.exe","8744","Services","0","25,404 K","Unknown","N/A","0:00:01","N/A"
+"OneDrive.exe","8848","Console","1","56,572 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","DDE Server Window"
+"svchost.exe","8976","Services","0","21,528 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","9036","Services","0","9,032 K","Unknown","N/A","0:00:00","N/A"
+"vmware-tray.exe","9164","Console","1","11,824 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","vmware-tray Main UI Window"
+"jusched.exe","6616","Console","1","13,392 K","Not Responding","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"svchost.exe","4188","Services","0","7,304 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","9152","Services","0","11,224 K","Unknown","N/A","0:00:00","N/A"
+"ApplicationFrameHost.exe","7256","Console","1","36,820 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Photos"
+"SystemSettings.exe","8636","Console","1","1,636 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:02","Settings"
+"svchost.exe","8656","Services","0","8,144 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3548","Console","1","13,340 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","4044","Services","0","14,308 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","6048","Services","0","6,400 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","5832","Services","0","11,068 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","5508","Console","1","13,692 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","5648","Services","0","12,640 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3412","Services","0","8,988 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","5932","Services","0","11,656 K","Unknown","N/A","0:00:00","N/A"
+"WidgetService.exe","3652","Console","1","24,288 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"dllhost.exe","4928","Console","1","9,868 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"msedgewebview2.exe","5552","Console","1","83,504 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","N/A"
+"msedgewebview2.exe","6212","Console","1","8,040 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedgewebview2.exe","6576","Console","1","37,888 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedgewebview2.exe","6444","Console","1","24,332 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedgewebview2.exe","8612","Console","1","16,508 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedgewebview2.exe","6540","Console","1","48,536 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","7384","Services","0","14,872 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","900","Services","0","15,968 K","Unknown","N/A","0:00:00","N/A"
+"Microsoft.Lightbox.exe","7232","Console","1","1,648 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Photos"
+"RuntimeBroker.exe","6588","Console","1","8,524 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"RuntimeBroker.exe","8248","Console","1","12,796 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"backgroundTaskHost.exe","8736","Console","1","1,676 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"RuntimeBroker.exe","2332","Console","1","8,296 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","6332","Services","0","8,712 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","7732","Services","0","27,776 K","Unknown","N/A","0:00:00","N/A"
+"msedge.exe","8676","Console","1","148,640 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","New tab - Profile 1 - Microsoft​ Edge"
+"svchost.exe","5800","Services","0","12,984 K","Unknown","N/A","0:00:00","N/A"
+"msedge.exe","7216","Console","1","9,300 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","2032","Console","1","69,892 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","1368","Console","1","27,988 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","6116","Console","1","18,248 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"smartscreen.exe","9176","Console","1","12,040 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","1424","Console","1","17,620 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","5124","Console","1","71,656 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","3936","Console","1","28,512 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"cmd.exe","1932","Console","1","19,424 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"conhost.exe","2148","Console","1","9,156 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"OpenConsole.exe","6264","Console","1","18,780 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"WindowsTerminal.exe","6136","Console","1","81,020 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:03","Command Prompt - tasklist  /v /fi "PID gt 100" /fo csv"
+"Notepad.exe","5884","Console","1","85,620 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Untitled - Notepad"
+"mspaint.exe","6476","Console","1","102,732 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","Untitled - Paint"
+"msedge.exe","2100","Console","1","27,096 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"RuntimeBroker.exe","8400","Console","1","30,260 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"SearchProtocolHost.exe","8568","Console","1","9,440 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"tasklist.exe","7320","Console","1","11,696 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"WmiPrvSE.exe","6684","Services","0","12,116 K","Unknown","N/A","0:00:00","N/A"
+
+C:\Users\ComLab - A>tasklist /v /fi "PID gt 500" /fo csv
+"Image Name","PID","Session Name","Session#","Mem Usage","Status","User Name","CPU Time","Window Title"
+"smss.exe","568","Services","0","1,304 K","Unknown","N/A","0:00:00","N/A"
+"csrss.exe","812","Services","0","6,804 K","Unknown","N/A","0:00:00","N/A"
+"wininit.exe","884","Services","0","8,036 K","Unknown","N/A","0:00:00","N/A"
+"csrss.exe","892","Console","1","6,964 K","Unknown","N/A","0:00:05","N/A"
+"winlogon.exe","956","Console","1","12,708 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1040","Services","0","31,876 K","Unknown","N/A","0:00:03","N/A"
+"fontdrvhost.exe","1076","Services","0","3,616 K","Unknown","N/A","0:00:00","N/A"
+"fontdrvhost.exe","1080","Console","1","4,356 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1172","Services","0","15,376 K","Unknown","N/A","0:00:05","N/A"
+"svchost.exe","1216","Services","0","10,640 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1300","Services","0","9,760 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1384","Services","0","12,036 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1448","Services","0","10,632 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1472","Services","0","6,868 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1680","Services","0","12,516 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1736","Services","0","14,660 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1808","Services","0","13,132 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1824","Services","0","7,212 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1832","Services","0","14,172 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1840","Services","0","14,212 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1848","Services","0","9,580 K","Unknown","N/A","0:00:00","N/A"
+"dwm.exe","1872","Console","1","154,872 K","Running","N/A","0:01:29","DWM Notification Window"
+"svchost.exe","756","Services","0","18,020 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","772","Services","0","16,576 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","2104","Services","0","66,276 K","Unknown","N/A","0:00:18","N/A"
+"svchost.exe","2112","Services","0","9,296 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2132","Services","0","7,096 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2168","Services","0","7,352 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2352","Services","0","9,872 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2416","Services","0","10,160 K","Unknown","N/A","0:00:03","N/A"
+"svchost.exe","2436","Services","0","8,296 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2456","Services","0","8,976 K","Unknown","N/A","0:00:00","N/A"
+"Memory Compression","2468","Services","0","165,176 K","Unknown","N/A","0:00:04","N/A"
+"svchost.exe","2500","Services","0","13,440 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2568","Services","0","9,564 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2588","Services","0","11,296 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","2784","Services","0","15,268 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2828","Services","0","9,516 K","Unknown","N/A","0:00:00","N/A"
+"RtkAudioService64.exe","2892","Services","0","9,548 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","2908","Services","0","8,476 K","Unknown","N/A","0:00:00","N/A"
+"dllhost.exe","1636","Services","0","10,068 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3008","Services","0","12,144 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3108","Services","0","8,828 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3232","Services","0","18,904 K","Unknown","N/A","0:00:03","N/A"
+"svchost.exe","3256","Services","0","11,204 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3400","Services","0","21,400 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3448","Services","0","15,380 K","Unknown","N/A","0:00:00","N/A"
+"spoolsv.exe","3524","Services","0","16,748 K","Unknown","N/A","0:00:00","N/A"
+"RAVBg64.exe","3532","Console","1","15,404 K","Running","N/A","0:00:00","Realtek HD Audio Background Process for Vista"
+"svchost.exe","3604","Services","0","20,472 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","3676","Services","0","9,084 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3756","Services","0","19,560 K","Unknown","N/A","0:00:04","N/A"
+"svchost.exe","3872","Services","0","16,288 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3992","Services","0","36,188 K","Unknown","N/A","0:00:01","N/A"
+"AdminService.exe","4000","Services","0","9,720 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","4012","Services","0","21,640 K","Unknown","N/A","0:00:02","N/A"
+"OfficeClickToRun.exe","4048","Services","0","42,068 K","Unknown","N/A","0:00:01","N/A"
+"jhi_service.exe","4060","Services","0","7,552 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","4080","Services","0","12,868 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3912","Services","0","11,160 K","Unknown","N/A","0:00:00","N/A"
+"MpDefenderCoreService.exe","3724","Services","0","17,880 K","Unknown","N/A","0:00:00","N/A"
+"LMS.exe","4108","Services","0","9,968 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","4120","Services","0","18,816 K","Unknown","N/A","0:00:03","N/A"
+"svchost.exe","4132","Services","0","10,996 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","4148","Services","0","6,600 K","Unknown","N/A","0:00:00","N/A"
+"vmnetdhcp.exe","4176","Services","0","6,140 K","Unknown","N/A","0:00:00","N/A"
+"vmnat.exe","4196","Services","0","7,300 K","Unknown","N/A","0:00:00","N/A"
+"WavesSysSvc64.exe","4212","Services","0","11,536 K","Unknown","N/A","0:00:00","N/A"
+"WMIRegistrationService.exe","4228","Services","0","12,772 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","4264","Services","0","18,832 K","Unknown","N/A","0:00:00","N/A"
+"MsMpEng.exe","4352","Services","0","167,852 K","Unknown","N/A","0:00:35","N/A"
+"vmware-authd.exe","4708","Services","0","11,984 K","Unknown","N/A","0:00:00","N/A"
+"vmware-usbarbitrator64.exe","4716","Services","0","13,216 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","5336","Services","0","10,008 K","Unknown","N/A","0:00:00","N/A"
+"AggregatorHost.exe","5732","Services","0","10,160 K","Unknown","N/A","0:00:00","N/A"
+"sihost.exe","5792","Console","1","34,052 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:02","N/A"
+"svchost.exe","5840","Console","1","21,548 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","5896","Console","1","6,724 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","5956","Console","1","30,136 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Windows Push Notifications Platform"
+"taskhostw.exe","6004","Console","1","17,528 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Task Host Window"
+"MicrosoftEdgeUpdate.exe","6012","Services","0","3,632 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","6056","Services","0","23,220 K","Unknown","N/A","0:00:01","N/A"
+"svchost.exe","3488","Services","0","20,416 K","Unknown","N/A","0:00:00","N/A"
+"ShellHost.exe","4284","Console","1","35,600 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Quick Settings"
+"explorer.exe","5084","Console","1","202,656 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:23","New tab"
+"WmiPrvSE.exe","5584","Services","0","11,080 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","6272","Services","0","5,208 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","6316","Console","1","22,980 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","6384","Services","0","13,200 K","Unknown","N/A","0:00:00","N/A"
+"SearchHost.exe","6868","Console","1","271,016 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:29","Search"
+"StartMenuExperienceHost.exe","6892","Console","1","88,852 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:02","Start"
+"Widgets.exe","6900","Console","1","40,788 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","N/A"
+"RuntimeBroker.exe","6992","Console","1","56,984 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:03","N/A"
+"svchost.exe","7060","Console","1","21,748 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"RuntimeBroker.exe","1268","Console","1","27,788 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OLEChannelWnd"
+"dllhost.exe","6200","Console","1","16,616 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"ctfmon.exe","8104","Console","1","32,864 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:11","N/A"
+"NisSrv.exe","6716","Services","0","11,416 K","Unknown","N/A","0:00:00","N/A"
+"SecurityHealthSystray.exe","7740","Console","1","12,044 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"SecurityHealthService.exe","3084","Services","0","21,424 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3780","Services","0","13,328 K","Unknown","N/A","0:00:00","N/A"
+"MoUsoCoreWorker.exe","7236","Services","0","20,936 K","Unknown","N/A","0:00:03","N/A"
+"MoNotificationUx.exe","6516","Console","1","12,136 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","WUIconWindow"
+"RtkNGUI64.exe","5908","Console","1","16,680 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Realtek HD Audio New CPL background window"
+"RAVBg64.exe","6948","Console","1","16,684 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Realtek HD Audio Background Process for Vista"
+"unsecapp.exe","4008","Console","1","8,916 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"WavesSvc64.exe","7748","Console","1","14,772 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","WavesFXConnection_Capture"
+"SearchIndexer.exe","8744","Services","0","25,352 K","Unknown","N/A","0:00:01","N/A"
+"OneDrive.exe","8848","Console","1","56,572 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","DDE Server Window"
+"svchost.exe","8976","Services","0","21,496 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","9036","Services","0","9,032 K","Unknown","N/A","0:00:00","N/A"
+"vmware-tray.exe","9164","Console","1","11,824 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","vmware-tray Main UI Window"
+"jusched.exe","6616","Console","1","13,392 K","Not Responding","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"svchost.exe","4188","Services","0","7,216 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","9152","Services","0","11,196 K","Unknown","N/A","0:00:00","N/A"
+"ApplicationFrameHost.exe","7256","Console","1","36,820 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Photos"
+"SystemSettings.exe","8636","Console","1","1,636 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:02","Settings"
+"svchost.exe","8656","Services","0","8,144 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3548","Console","1","13,340 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","4044","Services","0","14,308 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","6048","Services","0","6,400 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","5832","Services","0","11,068 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","5508","Console","1","13,692 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","5648","Services","0","12,644 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","3412","Services","0","8,988 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","5932","Services","0","11,652 K","Unknown","N/A","0:00:00","N/A"
+"WidgetService.exe","3652","Console","1","24,288 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"dllhost.exe","4928","Console","1","9,868 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"msedgewebview2.exe","5552","Console","1","83,504 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","N/A"
+"msedgewebview2.exe","6212","Console","1","8,040 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedgewebview2.exe","6576","Console","1","37,888 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedgewebview2.exe","6444","Console","1","24,332 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedgewebview2.exe","8612","Console","1","16,508 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedgewebview2.exe","6540","Console","1","48,536 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","7384","Services","0","14,876 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","900","Services","0","15,920 K","Unknown","N/A","0:00:00","N/A"
+"Microsoft.Lightbox.exe","7232","Console","1","1,648 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Photos"
+"RuntimeBroker.exe","6588","Console","1","8,524 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"RuntimeBroker.exe","8248","Console","1","12,692 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"backgroundTaskHost.exe","8736","Console","1","1,676 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"RuntimeBroker.exe","2332","Console","1","8,284 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"svchost.exe","6332","Services","0","8,712 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","7732","Services","0","27,728 K","Unknown","N/A","0:00:00","N/A"
+"msedge.exe","8676","Console","1","149,212 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","New tab - Profile 1 - Microsoft​ Edge"
+"svchost.exe","5800","Services","0","12,932 K","Unknown","N/A","0:00:00","N/A"
+"msedge.exe","7216","Console","1","9,312 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","2032","Console","1","69,988 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","1368","Console","1","27,876 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","6116","Console","1","18,248 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"smartscreen.exe","9176","Console","1","11,944 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","5124","Console","1","71,624 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"msedge.exe","3936","Console","1","28,504 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"cmd.exe","1932","Console","1","19,396 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"conhost.exe","2148","Console","1","9,128 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"OpenConsole.exe","6264","Console","1","18,664 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"WindowsTerminal.exe","6136","Console","1","82,292 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:04","Command Prompt - tasklist  /v /fi "PID gt 500" /fo csv"
+"Notepad.exe","5884","Console","1","85,504 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","Untitled - Notepad"
+"mspaint.exe","6476","Console","1","102,232 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:01","Untitled - Paint"
+"msedge.exe","2100","Console","1","27,132 K","Running","DESKTOP-QL87B50\ComLab - A","0:00:00","OleMainThreadWndName"
+"RuntimeBroker.exe","8400","Console","1","30,216 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"SearchProtocolHost.exe","8568","Console","1","9,160 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+"WmiPrvSE.exe","6684","Services","0","13,400 K","Unknown","N/A","0:00:02","N/A"
+"tasklist.exe","3800","Console","1","11,688 K","Unknown","DESKTOP-QL87B50\ComLab - A","0:00:00","N/A"
+
+C:\Users\ComLab - A>tasklist /fi "PID gt 1000" /fi
+ERROR: Invalid syntax. Value expected for '/fi'.
+Type "TASKLIST /?" for usage.
+
+C:\Users\ComLab - A>tasklist /fi "PID gt 1000" /fo
+ERROR: Invalid syntax. Value expected for '/fo'.
+Type "TASKLIST /?" for usage.
+
+C:\Users\ComLab - A>tasklist /fi "PID gt 1000" /fo csv
+"Image Name","PID","Session Name","Session#","Mem Usage"
+"svchost.exe","1040","Services","0","31,800 K"
+"fontdrvhost.exe","1076","Services","0","3,616 K"
+"fontdrvhost.exe","1080","Console","1","4,356 K"
+"svchost.exe","1172","Services","0","15,344 K"
+"svchost.exe","1216","Services","0","10,640 K"
+"svchost.exe","1300","Services","0","9,760 K"
+"svchost.exe","1384","Services","0","12,036 K"
+"svchost.exe","1448","Services","0","10,632 K"
+"svchost.exe","1472","Services","0","6,868 K"
+"svchost.exe","1680","Services","0","12,516 K"
+"svchost.exe","1736","Services","0","14,676 K"
+"svchost.exe","1808","Services","0","13,132 K"
+"svchost.exe","1824","Services","0","7,192 K"
+"svchost.exe","1832","Services","0","14,172 K"
+"svchost.exe","1840","Services","0","14,228 K"
+"svchost.exe","1848","Services","0","9,572 K"
+"dwm.exe","1872","Console","1","154,580 K"
+"svchost.exe","2104","Services","0","66,312 K"
+"svchost.exe","2112","Services","0","9,292 K"
+"svchost.exe","2132","Services","0","7,092 K"
+"svchost.exe","2168","Services","0","7,352 K"
+"svchost.exe","2352","Services","0","9,876 K"
+"svchost.exe","2416","Services","0","10,244 K"
+"svchost.exe","2436","Services","0","8,332 K"
+"svchost.exe","2456","Services","0","8,976 K"
+"Memory Compression","2468","Services","0","165,160 K"
+"svchost.exe","2500","Services","0","13,600 K"
+"svchost.exe","2568","Services","0","9,564 K"
+"svchost.exe","2588","Services","0","10,768 K"
+"svchost.exe","2784","Services","0","15,268 K"
+"svchost.exe","2828","Services","0","9,556 K"
+"RtkAudioService64.exe","2892","Services","0","9,548 K"
+"svchost.exe","2908","Services","0","8,476 K"
+"dllhost.exe","1636","Services","0","10,068 K"
+"svchost.exe","3008","Services","0","12,036 K"
+"svchost.exe","3108","Services","0","8,756 K"
+"svchost.exe","3232","Services","0","18,904 K"
+"svchost.exe","3256","Services","0","11,196 K"
+"svchost.exe","3400","Services","0","21,400 K"
+"svchost.exe","3448","Services","0","15,376 K"
+"spoolsv.exe","3524","Services","0","16,748 K"
+"RAVBg64.exe","3532","Console","1","15,404 K"
+"svchost.exe","3604","Services","0","20,432 K"
+"svchost.exe","3676","Services","0","9,080 K"
+"svchost.exe","3756","Services","0","19,616 K"
+"svchost.exe","3872","Services","0","16,220 K"
+"svchost.exe","3992","Services","0","36,296 K"
+"AdminService.exe","4000","Services","0","9,720 K"
+"svchost.exe","4012","Services","0","21,744 K"
+"OfficeClickToRun.exe","4048","Services","0","42,052 K"
+"jhi_service.exe","4060","Services","0","7,552 K"
+"svchost.exe","4080","Services","0","12,868 K"
+"svchost.exe","3912","Services","0","11,160 K"
+"MpDefenderCoreService.exe","3724","Services","0","17,880 K"
+"LMS.exe","4108","Services","0","9,968 K"
+"svchost.exe","4120","Services","0","18,784 K"
+"svchost.exe","4132","Services","0","10,996 K"
+"svchost.exe","4148","Services","0","6,600 K"
+"vmnetdhcp.exe","4176","Services","0","6,140 K"
+"vmnat.exe","4196","Services","0","7,300 K"
+"WavesSysSvc64.exe","4212","Services","0","11,536 K"
+"WMIRegistrationService.exe","4228","Services","0","12,772 K"
+"svchost.exe","4264","Services","0","18,832 K"
+"MsMpEng.exe","4352","Services","0","168,668 K"
+"vmware-authd.exe","4708","Services","0","11,984 K"
+"vmware-usbarbitrator64.exe","4716","Services","0","13,216 K"
+"svchost.exe","5336","Services","0","10,016 K"
+"AggregatorHost.exe","5732","Services","0","10,160 K"
+"sihost.exe","5792","Console","1","34,052 K"
+"svchost.exe","5840","Console","1","21,528 K"
+"svchost.exe","5896","Console","1","6,724 K"
+"svchost.exe","5956","Console","1","30,160 K"
+"taskhostw.exe","6004","Console","1","17,520 K"
+"MicrosoftEdgeUpdate.exe","6012","Services","0","3,632 K"
+"svchost.exe","6056","Services","0","23,188 K"
+"svchost.exe","3488","Services","0","20,456 K"
+"ShellHost.exe","4284","Console","1","35,636 K"
+"explorer.exe","5084","Console","1","202,148 K"
+"WmiPrvSE.exe","5584","Services","0","11,080 K"
+"svchost.exe","6272","Services","0","5,208 K"
+"svchost.exe","6316","Console","1","22,964 K"
+"svchost.exe","6384","Services","0","13,160 K"
+"SearchHost.exe","6868","Console","1","271,016 K"
+"StartMenuExperienceHost.exe","6892","Console","1","88,904 K"
+"Widgets.exe","6900","Console","1","40,820 K"
+"RuntimeBroker.exe","6992","Console","1","57,004 K"
+"svchost.exe","7060","Console","1","21,712 K"
+"RuntimeBroker.exe","1268","Console","1","27,792 K"
+"dllhost.exe","6200","Console","1","16,616 K"
+"ctfmon.exe","8104","Console","1","32,900 K"
+"NisSrv.exe","6716","Services","0","11,416 K"
+"SecurityHealthSystray.exe","7740","Console","1","12,044 K"
+"SecurityHealthService.exe","3084","Services","0","21,480 K"
+"svchost.exe","3780","Services","0","13,328 K"
+"MoUsoCoreWorker.exe","7236","Services","0","20,936 K"
+"MoNotificationUx.exe","6516","Console","1","12,136 K"
+"RtkNGUI64.exe","5908","Console","1","16,680 K"
+"RAVBg64.exe","6948","Console","1","16,684 K"
+"unsecapp.exe","4008","Console","1","8,900 K"
+"WavesSvc64.exe","7748","Console","1","14,772 K"
+"SearchIndexer.exe","8744","Services","0","25,340 K"
+"OneDrive.exe","8848","Console","1","56,572 K"
+"svchost.exe","8976","Services","0","21,500 K"
+"svchost.exe","9036","Services","0","9,032 K"
+"vmware-tray.exe","9164","Console","1","11,824 K"
+"jusched.exe","6616","Console","1","13,392 K"
+"svchost.exe","4188","Services","0","7,168 K"
+"svchost.exe","9152","Services","0","11,196 K"
+"ApplicationFrameHost.exe","7256","Console","1","36,804 K"
+"SystemSettings.exe","8636","Console","1","1,636 K"
+"svchost.exe","8656","Services","0","8,148 K"
+"svchost.exe","3548","Console","1","13,340 K"
+"svchost.exe","4044","Services","0","14,308 K"
+"svchost.exe","6048","Services","0","6,400 K"
+"svchost.exe","5832","Services","0","11,064 K"
+"svchost.exe","5508","Console","1","13,692 K"
+"svchost.exe","5648","Services","0","12,640 K"
+"svchost.exe","3412","Services","0","8,992 K"
+"svchost.exe","5932","Services","0","11,652 K"
+"WidgetService.exe","3652","Console","1","24,288 K"
+"dllhost.exe","4928","Console","1","9,868 K"
+"msedgewebview2.exe","5552","Console","1","83,504 K"
+"msedgewebview2.exe","6212","Console","1","8,040 K"
+"msedgewebview2.exe","6576","Console","1","37,888 K"
+"msedgewebview2.exe","6444","Console","1","24,332 K"
+"msedgewebview2.exe","8612","Console","1","16,508 K"
+"msedgewebview2.exe","6540","Console","1","48,536 K"
+"svchost.exe","7384","Services","0","14,876 K"
+"Microsoft.Lightbox.exe","7232","Console","1","1,648 K"
+"RuntimeBroker.exe","6588","Console","1","8,524 K"
+"RuntimeBroker.exe","8248","Console","1","12,748 K"
+"backgroundTaskHost.exe","8736","Console","1","1,676 K"
+"RuntimeBroker.exe","2332","Console","1","8,296 K"
+"svchost.exe","6332","Services","0","8,676 K"
+"svchost.exe","7732","Services","0","27,748 K"
+"msedge.exe","8676","Console","1","147,124 K"
+"svchost.exe","5800","Services","0","12,976 K"
+"msedge.exe","7216","Console","1","9,300 K"
+"msedge.exe","2032","Console","1","69,936 K"
+"msedge.exe","1368","Console","1","27,872 K"
+"msedge.exe","6116","Console","1","18,248 K"
+"smartscreen.exe","9176","Console","1","11,944 K"
+"msedge.exe","5124","Console","1","71,100 K"
+"msedge.exe","3936","Console","1","28,136 K"
+"cmd.exe","1932","Console","1","19,368 K"
+"conhost.exe","2148","Console","1","9,112 K"
+"OpenConsole.exe","6264","Console","1","18,704 K"
+"WindowsTerminal.exe","6136","Console","1","82,260 K"
+"Notepad.exe","5884","Console","1","85,376 K"
+"mspaint.exe","6476","Console","1","102,016 K"
+"msedge.exe","2100","Console","1","27,032 K"
+"RuntimeBroker.exe","8400","Console","1","27,256 K"
+"WmiPrvSE.exe","6684","Services","0","14,192 K"
+"msedge.exe","9076","Console","1","16,620 K"
+"tasklist.exe","7044","Console","1","10,880 K"
+
+C:\Users\ComLab - A>tasklist /fi "PID gt 5000" /fo csv
+"Image Name","PID","Session Name","Session#","Mem Usage"
+"svchost.exe","5336","Services","0","10,016 K"
+"AggregatorHost.exe","5732","Services","0","10,160 K"
+"sihost.exe","5792","Console","1","34,012 K"
+"svchost.exe","5840","Console","1","21,528 K"
+"svchost.exe","5896","Console","1","6,724 K"
+"svchost.exe","5956","Console","1","30,160 K"
+"taskhostw.exe","6004","Console","1","17,520 K"
+"MicrosoftEdgeUpdate.exe","6012","Services","0","3,632 K"
+"svchost.exe","6056","Services","0","23,188 K"
+"explorer.exe","5084","Console","1","202,112 K"
+"WmiPrvSE.exe","5584","Services","0","11,080 K"
+"svchost.exe","6272","Services","0","5,208 K"
+"svchost.exe","6316","Console","1","22,960 K"
+"svchost.exe","6384","Services","0","13,160 K"
+"SearchHost.exe","6868","Console","1","270,996 K"
+"StartMenuExperienceHost.exe","6892","Console","1","88,900 K"
+"Widgets.exe","6900","Console","1","40,820 K"
+"RuntimeBroker.exe","6992","Console","1","56,960 K"
+"svchost.exe","7060","Console","1","21,712 K"
+"dllhost.exe","6200","Console","1","16,616 K"
+"ctfmon.exe","8104","Console","1","32,900 K"
+"NisSrv.exe","6716","Services","0","11,400 K"
+"SecurityHealthSystray.exe","7740","Console","1","12,044 K"
+"MoUsoCoreWorker.exe","7236","Services","0","20,936 K"
+"MoNotificationUx.exe","6516","Console","1","12,136 K"
+"RtkNGUI64.exe","5908","Console","1","16,680 K"
+"RAVBg64.exe","6948","Console","1","16,684 K"
+"WavesSvc64.exe","7748","Console","1","14,772 K"
+"SearchIndexer.exe","8744","Services","0","25,260 K"
+"OneDrive.exe","8848","Console","1","56,576 K"
+"svchost.exe","8976","Services","0","21,500 K"
+"svchost.exe","9036","Services","0","9,032 K"
+"vmware-tray.exe","9164","Console","1","11,824 K"
+"jusched.exe","6616","Console","1","13,392 K"
+"svchost.exe","9152","Services","0","11,196 K"
+"ApplicationFrameHost.exe","7256","Console","1","36,804 K"
+"SystemSettings.exe","8636","Console","1","1,636 K"
+"svchost.exe","8656","Services","0","8,148 K"
+"svchost.exe","6048","Services","0","6,400 K"
+"svchost.exe","5832","Services","0","11,064 K"
+"svchost.exe","5508","Console","1","13,692 K"
+"svchost.exe","5648","Services","0","12,640 K"
+"svchost.exe","5932","Services","0","11,652 K"
+"msedgewebview2.exe","5552","Console","1","83,504 K"
+"msedgewebview2.exe","6212","Console","1","8,040 K"
+"msedgewebview2.exe","6576","Console","1","37,888 K"
+"msedgewebview2.exe","6444","Console","1","24,332 K"
+"msedgewebview2.exe","8612","Console","1","16,508 K"
+"msedgewebview2.exe","6540","Console","1","48,536 K"
+"svchost.exe","7384","Services","0","14,872 K"
+"Microsoft.Lightbox.exe","7232","Console","1","1,648 K"
+"RuntimeBroker.exe","6588","Console","1","8,524 K"
+"RuntimeBroker.exe","8248","Console","1","12,748 K"
+"backgroundTaskHost.exe","8736","Console","1","1,676 K"
+"svchost.exe","6332","Services","0","8,676 K"
+"svchost.exe","7732","Services","0","27,748 K"
+"msedge.exe","8676","Console","1","146,584 K"
+"svchost.exe","5800","Services","0","12,976 K"
+"msedge.exe","7216","Console","1","9,312 K"
+"msedge.exe","6116","Console","1","18,248 K"
+"smartscreen.exe","9176","Console","1","11,944 K"
+"msedge.exe","5124","Console","1","71,068 K"
+"OpenConsole.exe","6264","Console","1","18,708 K"
+"WindowsTerminal.exe","6136","Console","1","82,472 K"
+"Notepad.exe","5884","Console","1","85,376 K"
+"mspaint.exe","6476","Console","1","101,768 K"
+"RuntimeBroker.exe","8400","Console","1","27,256 K"
+"WmiPrvSE.exe","6684","Services","0","13,204 K"
+"tasklist.exe","6532","Console","1","10,888 K"
+
+C:\Users\ComLab - A>taskkill /IM Notepad.exe
+SUCCESS: Sent termination signal to the process "Notepad.exe" with PID 5884.
+
+C:\Users\ComLab - A>taskkill /PID 2100 /PID 6476
+SUCCESS: Sent termination signal to the process with PID 6476.
+SUCCESS: Sent termination signal to the process with PID 2100.
+
+C:\Users\ComLab - A>schtasks /query
+
+Folder: \
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+OneDrive Per-Machine Standalone Update T 11/7/2025 5:16:25 PM   Ready
+OneDrive Reporting Task-S-1-5-21-3496614 11/7/2025 11:02:12 AM  Ready
+OneDrive Startup Task-S-1-5-21-349661438 N/A                    Ready
+
+Folder: \Microsoft
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Office
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Office Automatic Updates 2.0             11/7/2025 8:23:54 AM   Ready
+Office ClickToRun Service Monitor        11/7/2025 6:34:21 AM   Ready
+Office Feature Updates                   11/6/2025 10:28:54 PM  Ready
+Office Feature Updates Logon             N/A                    Ready
+Office Performance Monitor               N/A                    Ready
+
+Folder: \Microsoft\OneCore
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\.NET Framework
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+.NET Framework NGEN v4.0.30319           N/A                    Ready
+.NET Framework NGEN v4.0.30319 64        N/A                    Ready
+.NET Framework NGEN v4.0.30319 64 Critic N/A                    Disabled
+.NET Framework NGEN v4.0.30319 Critical  N/A                    Disabled
+
+Folder: \Microsoft\Windows\Active Directory Rights Management Services Client
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+AD RMS Rights Policy Template Management N/A                    Disabled
+AD RMS Rights Policy Template Management N/A                    Ready
+
+Folder: \Microsoft\Windows\AppID
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+PolicyConverter                          N/A                    Ready
+VerifiedPublisherCertStoreCheck          N/A                    Ready
+
+Folder: \Microsoft\Windows\Application Experience
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MareBackup                               N/A                    Ready
+Microsoft Compatibility Appraiser        11/6/2025 9:49:24 PM   Ready
+Microsoft Compatibility Appraiser Exp    N/A                    Ready
+PcaPatchDbTask                           11/7/2025 3:23:02 AM   Ready
+SdbinstMergeDbTask                       N/A                    Ready
+StartupAppTask                           N/A                    Ready
+
+Folder: \Microsoft\Windows\ApplicationData
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+appuriverifierdaily                      N/A                    Ready
+appuriverifierinstall                    N/A                    Ready
+CleanupTemporaryState                    N/A                    Ready
+DsSvcCleanup                             N/A                    Ready
+
+Folder: \Microsoft\Windows\AppListBackup
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Backup                                   N/A                    Ready
+BackupNonMaintenance                     11/15/2025 12:03:57 AM Ready
+
+Folder: \Microsoft\Windows\AppxDeploymentClient
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Pre-staged app cleanup                   N/A                    Disabled
+
+Folder: \Microsoft\Windows\Autochk
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Proxy                                    N/A                    Ready
+
+Folder: \Microsoft\Windows\BitLocker
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+BitLocker Encrypt All Drives             N/A                    Ready
+BitLocker MDM policy Refresh             N/A                    Ready
+
+Folder: \Microsoft\Windows\Bluetooth
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UninstallDeviceTask                      N/A                    Ready
+
+Folder: \Microsoft\Windows\BrokerInfrastructure
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+BgTaskRegistrationMaintenanceTask        N/A                    Ready
+
+Folder: \Microsoft\Windows\capabilityaccessmanager
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+maintenancetasks                         N/A                    Ready
+
+Folder: \Microsoft\Windows\CertificateServicesClient
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UserTask                                 N/A                    Ready
+UserTask-Roam                            N/A                    Ready
+
+Folder: \Microsoft\Windows\Chkdsk
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ProactiveScan                            N/A                    Ready
+SyspartRepair                            N/A                    Ready
+
+Folder: \Microsoft\Windows\CloudExperienceHost
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+CreateObjectTask                         N/A                    Ready
+
+Folder: \Microsoft\Windows\CloudRestore
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Backup                                   11/9/2025 4:36:48 AM   Ready
+Restore                                  N/A                    Ready
+
+Folder: \Microsoft\Windows\ConsentUX
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\ConsentUX\UnifiedConsent
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UnifiedConsentSyncTask                   11/7/2025 12:00:00 PM  Ready
+
+Folder: \Microsoft\Windows\Customer Experience Improvement Program
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Consolidator                             11/7/2025 12:00:00 AM  Ready
+UsbCeip                                  N/A                    Ready
+
+Folder: \Microsoft\Windows\Data Integrity Scan
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Data Integrity Check And Scan            11/6/2025 11:08:09 PM  Ready
+Data Integrity Scan                      N/A                    Ready
+Data Integrity Scan for Crash Recovery   N/A                    Ready
+
+Folder: \Microsoft\Windows\Defrag
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ScheduledDefrag                          N/A                    Ready
+
+Folder: \Microsoft\Windows\Device Information
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Device                                   11/7/2025 4:25:23 AM   Ready
+Device User                              N/A                    Ready
+
+Folder: \Microsoft\Windows\Diagnosis
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RecommendedTroubleshootingScanner        N/A                    Ready
+Scheduled                                N/A                    Ready
+UnexpectedCodepath                       N/A                    Ready
+
+Folder: \Microsoft\Windows\DirectX
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+DirectXDatabaseUpdater                   N/A                    Ready
+DXGIAdapterCache                         N/A                    Ready
+
+Folder: \Microsoft\Windows\DiskCleanup
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SilentCleanup                            N/A                    Ready
+
+Folder: \Microsoft\Windows\DiskDiagnostic
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Microsoft-Windows-DiskDiagnosticDataColl N/A                    Disabled
+Microsoft-Windows-DiskDiagnosticResolver N/A                    Disabled
+
+Folder: \Microsoft\Windows\DiskFootprint
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Diagnostics                              N/A                    Ready
+StorageSense                             N/A                    Ready
+
+Folder: \Microsoft\Windows\DUSM
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+dusmtask                                 N/A                    Ready
+
+Folder: \Microsoft\Windows\EDP
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+EDP App Launch Task                      N/A                    Ready
+EDP Auth Task                            N/A                    Ready
+EDP Inaccessible Credentials Task        N/A                    Ready
+StorageCardEncryption Task               N/A                    Ready
+
+Folder: \Microsoft\Windows\ExploitGuard
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ExploitGuard MDM policy Refresh          N/A                    Ready
+
+Folder: \Microsoft\Windows\Feedback
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Feedback\Siuf
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+DmClient                                 N/A                    Ready
+DmClientOnScenarioDownload               N/A                    Ready
+
+Folder: \Microsoft\Windows\FileHistory
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+File History (maintenance mode)          N/A                    Ready
+
+Folder: \Microsoft\Windows\Flighting
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Flighting\FeatureConfig
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+BootstrapUsageDataReporting              N/A                    Disabled
+ReconcileFeatures                        N/A                    Ready
+UsageDataFlushing                        N/A                    Ready
+UsageDataReceiver                        N/A                    Ready
+UsageDataReporting                       N/A                    Ready
+
+Folder: \Microsoft\Windows\Flighting\OneSettings
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RefreshCache                             11/6/2025 11:57:17 PM  Ready
+
+Folder: \Microsoft\Windows\input
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+InputSettingsRestoreDataAvailable        N/A                    Ready
+LocalUserSyncDataAvailable               N/A                    Ready
+MouseSyncDataAvailable                   N/A                    Ready
+PenSyncDataAvailable                     N/A                    Ready
+syncpensettings                          N/A                    Ready
+TouchpadSyncDataAvailable                N/A                    Ready
+
+Folder: \Microsoft\Windows\InstallService
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RestoreDevice                            N/A                    Ready
+ScanForUpdates                           11/7/2025 6:27:44 PM   Ready
+ScanForUpdatesAsUser                     N/A                    Ready
+WakeUpAndContinueUpdates                 N/A                    Disabled
+WakeUpAndScanForUpdates                  N/A                    Disabled
+
+Folder: \Microsoft\Windows\International
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Synchronize Language Settings            N/A                    Ready
+
+Folder: \Microsoft\Windows\Kernel
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+La57Cleanup                              N/A                    Ready
+
+Folder: \Microsoft\Windows\LanguageComponentsInstaller
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Installation                             N/A                    Ready
+ReconcileLanguageResources               N/A                    Ready
+
+Folder: \Microsoft\Windows\Live
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Location
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+WindowsActionDialog                      N/A                    Ready
+
+Folder: \Microsoft\Windows\Maintenance
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+WinSAT                                   N/A                    Disabled
+
+Folder: \Microsoft\Windows\Management
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Management\Autopilot
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+DetectHardwareChange                     N/A                    Disabled
+RemediateHardwareChange                  N/A                    Disabled
+
+Folder: \Microsoft\Windows\Management\Provisioning
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Cellular                                 N/A                    Ready
+Logon                                    N/A                    Ready
+MdmDiagnosticsCleanup                    N/A                    Disabled
+Retry                                    N/A                    Disabled
+RunOnReboot                              N/A                    Disabled
+
+Folder: \Microsoft\Windows\Maps
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MapsToastTask                            N/A                    Ready
+MapsUpdateTask                           N/A                    Disabled
+
+Folder: \Microsoft\Windows\MemoryDiagnostic
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ProcessMemoryDiagnosticEvents            N/A                    Ready
+RunFullMemoryDiagnostic                  N/A                    Disabled
+
+Folder: \Microsoft\Windows\MUI
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+LPRemove                                 N/A                    Ready
+
+Folder: \Microsoft\Windows\Multimedia
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SystemSoundsService                      N/A                    Running
+
+Folder: \Microsoft\Windows\Network Connectivity Status Indicator
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+NcsiIdentifyUserProxies                  N/A                    Ready
+
+Folder: \Microsoft\Windows\NlaSvc
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+WiFiTask                                 N/A                    Ready
+
+Folder: \Microsoft\Windows\PerformanceTrace
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RequestTrace                             N/A                    Ready
+
+Folder: \Microsoft\Windows\PI
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SecureBootEncodeUEFI                     1/1/2026 12:00:00 PM   Ready
+
+Folder: \Microsoft\Windows\PLA
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Plug and Play
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Device Install Group Policy              N/A                    Ready
+Device Install Reboot Required           N/A                    Ready
+Sysprep Generalize Drivers               N/A                    Ready
+
+Folder: \Microsoft\Windows\Power Efficiency Diagnostics
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+AnalyzeSystem                            N/A                    Ready
+
+Folder: \Microsoft\Windows\Printing
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+EduPrintProv                             N/A                    Ready
+PrinterCleanupTask                       11/30/2025 12:00:00 PM Ready
+PrintJobCleanupTask                      N/A                    Disabled
+
+Folder: \Microsoft\Windows\RecoveryEnvironment
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+VerifyWinRE                              N/A                    Disabled
+
+Folder: \Microsoft\Windows\ReFsDedupSvc
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Initialization                           N/A                    Ready
+
+Folder: \Microsoft\Windows\Registry
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RegIdleBackup                            N/A                    Ready
+
+Folder: \Microsoft\Windows\Security
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Security\Pwdless
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+IntelligentPwdlessTask                   11/7/2025 3:00:00 AM   Ready
+
+Folder: \Microsoft\Windows\Servicing
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+OOBEFodSetup                             N/A                    Disabled
+StartComponentCleanup                    N/A                    Ready
+
+Folder: \Microsoft\Windows\SharedPC
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Account Cleanup                          N/A                    Disabled
+
+Folder: \Microsoft\Windows\Shell
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+CreateObjectTask                         N/A                    Ready
+FamilySafetyMonitor                      N/A                    Ready
+FamilySafetyRefreshTask                  N/A                    Ready
+IndexerAutomaticMaintenance              N/A                    Ready
+ThemesSyncedImageDownload                N/A                    Ready
+
+Folder: \Microsoft\Windows\SoftwareProtectionPlatform
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SvcRestartTaskLogon                      N/A                    Disabled
+
+Folder: \Microsoft\Windows\SpacePort
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SpaceAgentTask                           N/A                    Ready
+SpaceManagerTask                         N/A                    Ready
+
+Folder: \Microsoft\Windows\StateRepository
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MaintenanceTasks                         N/A                    Ready
+
+Folder: \Microsoft\Windows\Storage Tiers Management
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Storage Tiers Management Initialization  N/A                    Ready
+Storage Tiers Optimization               N/A                    Disabled
+
+Folder: \Microsoft\Windows\Subscription
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+EnableLicenseAcquisition                 N/A                    Ready
+LicenseAcquisition                       N/A                    Disabled
+
+Folder: \Microsoft\Windows\Sustainability
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+PowerGridForecastTask                    11/7/2025 12:19:07 PM  Ready
+SustainabilityTelemetry                  N/A                    Ready
+
+Folder: \Microsoft\Windows\Sysmain
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+HybridDriveCachePrepopulate              N/A                    Disabled
+HybridDriveCacheRebalance                N/A                    Disabled
+ResPriStaticDbSync                       N/A                    Ready
+WsSwapAssessmentTask                     N/A                    Ready
+
+Folder: \Microsoft\Windows\SystemRestore
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SR                                       N/A                    Ready
+
+Folder: \Microsoft\Windows\Task Manager
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Interactive                              N/A                    Ready
+
+Folder: \Microsoft\Windows\TextServicesFramework
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MsCtfMonitor                             N/A                    Ready
+
+Folder: \Microsoft\Windows\Time Synchronization
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ForceSynchronizeTime                     N/A                    Ready
+SynchronizeTime                          N/A                    Ready
+
+Folder: \Microsoft\Windows\Time Zone
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SynchronizeTimeZone                      N/A                    Ready
+
+Folder: \Microsoft\Windows\UNP
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RunUpdateNotificationMgr                 N/A                    Disabled
+
+Folder: \Microsoft\Windows\UPnP
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UPnPHostConfig                           N/A                    Ready
+
+Folder: \Microsoft\Windows\USB
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Usb-Notifications                        N/A                    Ready
+
+Folder: \Microsoft\Windows\WCM
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+WiFiTask                                 N/A                    Ready
+
+Folder: \Microsoft\Windows\WDI
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ResolutionHost                           N/A                    Ready
+
+Folder: \Microsoft\Windows\Windows Defender
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Windows Defender Cache Maintenance       N/A                    Ready
+Windows Defender Cleanup                 N/A                    Ready
+Windows Defender Scheduled Scan          N/A                    Ready
+Windows Defender Verification            N/A                    Ready
+
+Folder: \Microsoft\Windows\Windows Error Reporting
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+QueueReporting                           11/7/2025 12:07:57 AM  Ready
+
+Folder: \Microsoft\Windows\Windows Filtering Platform
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+BfeOnServiceStartTypeChange              N/A                    Ready
+
+Folder: \Microsoft\Windows\Windows Media Sharing
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UpdateLibrary                            N/A                    Ready
+
+Folder: \Microsoft\Windows\WindowsColorSystem
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Calibration Loader                       N/A                    Ready
+
+Folder: \Microsoft\Windows\WindowsUpdate
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Scheduled Start                          N/A                    Ready
+
+Folder: \Microsoft\Windows\Wininet
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+CacheTask                                N/A                    Running
+
+Folder: \Microsoft\Windows\WlanSvc
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+CDSSync                                  N/A                    Ready
+MoProfileManagement                      N/A                    Ready
+
+Folder: \Microsoft\Windows\Work Folders
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Work Folders Logon Synchronization       N/A                    Ready
+Work Folders Maintenance Work            N/A                    Ready
+
+Folder: \Microsoft\Windows\Workplace Join
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Automatic-Device-Join                    N/A                    Disabled
+Device-Sync                              N/A                    Disabled
+Recovery-Check                           N/A                    Disabled
+
+Folder: \Microsoft\Windows\WwanSvc
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+NotificationTask                         N/A                    Ready
+OobeDiscovery                            N/A                    Ready
+
+Folder: \Microsoft\XblGameSave
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+XblGameSaveTask                          N/A                    Ready
+
+C:\Users\ComLab - A>schtask /create /sc hourly /st 12:30 /tn Taskauto1 /tr "C:\Windows\notepad.exe"
+'schtask' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\ComLab - A>schtask /create /sc hourly /st 12:30 /tn Taskauto1 /tr "'C:\Windows\notepad.exe'"
+'schtask' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\ComLab - A>schtask /create /sc hourly /st 12:30 /tn Taskauto1 /tr '"C:\Windows\notepad.exe"'
+'schtask' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\ComLab - A>schtasks /create /sc hourly /st 12:31 /tn Taskauto1 /tr "'C:\Windows\notepad.exe'"
+SUCCESS: The scheduled task "Taskauto1" has successfully been created.
+
+C:\Users\ComLab - A>
